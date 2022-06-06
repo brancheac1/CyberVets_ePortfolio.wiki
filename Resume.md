@@ -1,8 +1,8 @@
-****SUMMARY
+# SUMMARY
 
-An active-duty United States Army National Guard leader with more than 32 years of experience in aviation maintenance, budget analyst, and human resources management. I have directed inspection, assembly, quality, and distribution of flight, safety and survival equipment worldwide. During my career, I have successfully managed operations, training programs, and inventory, of multi-million-dollar aircraft systems. Notably, I am an adaptable professional with a keen interest in technology and cybersecurity.
+An active-duty United States Army National Guard Sergeant Major with more than 32 years of experience in aviation maintenance, budget analyst, and human resources management. I have directed inspection, assembly, quality, and distribution of flight, safety and survival equipment worldwide. During my career, I have successfully managed operations, training programs, and inventory, of multi-million-dollar aircraft systems. Notably, I am an adaptable professional with a keen interest in technology and cybersecurity.
 
-CORE COMPETENCIES
+# CORE COMPETENCIES
 ▪ Aviation Maintenance
 ▪ Aviation Management
 ▪ Budget Analyst
@@ -13,15 +13,15 @@ CORE COMPETENCIES
 ▪ Testing and Evaluation
 ▪ Training & Development
 
-CLEARANCE
+# CLEARANCE
 Secret - Active
 
-EXPERIENCE
+# EXPERIENCE
 Army National Guard November 1989 - Present
 Aviation Management October 2019 – Present
 
-Brigade Operations Sergeant Major – 29th Combat Aviation Brigade 40 hours per week (HPW)
-Supervisory Management
+## Brigade Operations Sergeant Major – 29th Combat Aviation Brigade 40 hours per week (HPW)
+### Supervisory Management
 ▪ Supervisor and non-commissioned officer in charge (NCOIC) in the operations and training (S3) section. Responsible for the synchronization of all staff functions for the commander and ensuring adequate training, funding, and development plans are in place and executed for and by the Battalions
 ▪ Enforces established policies and standards for enlisted Soldiers about performance, care, conduct, appearance, effective personnel utilization, management, and training
 ▪ Lead, supervise, and train cross-departmental teams of 60 personnel on warfighter exercises and processes
@@ -36,9 +36,9 @@ Supervisory Management
 ▪ Supervise the development and instruction of training programs.
 ▪ Maintain accountability and mission readiness and additional mission equipment valued at over $4 million
 
-Battalion Operations NCOIC / First Sergeant August 2016 – September 2019
-1100th Theater Aviation Sustainment Maintenance Group 40 HPW
-Operations and Maintenance
+## Battalion Operations NCOIC / First Sergeant August 2016 – September 2019
+## 1100th Theater Aviation Sustainment Maintenance Group 40 HPW
+### Operations and Maintenance
 ▪ Led the readiness, training, manning, equipping, safety, standardization, discipline, and welfare of 105 soldiers
 ▪ Provided personnel and equipment for mission command functions, security, and protection of the group headquarters
 ▪ Developed leaders and Soldiers and for building unit cohesion and support systems to support prolonged combat deployments
