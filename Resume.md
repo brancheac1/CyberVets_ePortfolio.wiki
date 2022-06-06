@@ -1,5 +1,6 @@
 EXECUTIVE SUMMARY
 An active-duty United States Army National Guard leader with more than 32 years of experience in aviation maintenance, budget analyst, and human resources management. I have directed inspection, assembly, quality, and distribution of flight, safety and survival equipment worldwide. During my career, I have successfully managed operations, training programs, and inventory, of multi-million-dollar aircraft systems. Notably, I am an adaptable professional with a keen interest in technology and cybersecurity.
+
 CORE COMPETENCIES
 ▪ Aviation Maintenance
 ▪ Aviation Management
@@ -10,11 +11,14 @@ CORE COMPETENCIES
 ▪ Service and Engagement
 ▪ Testing and Evaluation
 ▪ Training & Development
+
 CLEARANCE
 Secret - Active
+
 EXPERIENCE
 Army National Guard November 1989 - Present
 Aviation Management October 2019 – Present
+
 Brigade Operations Sergeant Major – 29th Combat Aviation Brigade 40 hours per week (HPW)
 Supervisory Management
 ▪ Supervisor and non-commissioned officer in charge (NCOIC) in the operations and training (S3) section. Responsible for the synchronization of all staff functions for the commander and ensuring adequate training, funding, and development plans are in place and executed for and by the Battalions
@@ -30,6 +34,7 @@ Supervisory Management
 ▪ Ensures upper-level tracking mechanisms for training are adjudicated and updated to provide current status for state-level leaders
 ▪ Supervise the development and instruction of training programs.
 ▪ Maintain accountability and mission readiness and additional mission equipment valued at over $4 million
+
 Battalion Operations NCOIC / First Sergeant August 2016 – September 2019
 1100th Theater Aviation Sustainment Maintenance Group 40 HPW
 Operations and Maintenance
@@ -38,7 +43,7 @@ Operations and Maintenance
 ▪ Developed leaders and Soldiers and for building unit cohesion and support systems to support prolonged combat deployments
 ▪ Maintained accountability and mission readiness and additional mission equipment valued at over $3 million
 ▪ Managed and distributed training dollars to and for subordinate units and Battalion Staff.
-2
+
 Human Resources Specialist November 2014 – July 2016
 Battalion Operations Sergeant – 581st Troop Command 40 HPW
 Leadership and Development
@@ -50,6 +55,7 @@ Leadership and Development
 ▪ Maintained appropriate staffing levels and prepared recommendations for staff officers
 ▪ Guided team on issues regarding employee relations, training, policy, and regulations
 ▪ Evaluated personnel qualifications for special assignments
+
 Plans and Operations Sergeant State Partnership Program Administrator March 2014 - November 2014
 Joint Forces Headquarters 40 HPW
 Human Resources Management
@@ -58,6 +64,7 @@ Human Resources Management
 ▪ Advised commanders on soldiers and personnel readiness and strength levels of supported reporting units
 ▪ Produced HR reports on activities critical for decision making
 ▪ Managed all leave reconciliations; researching, correcting, processing errors
+
 State Individual Training Manager / Assistant Budget Analyst June 2008 - March 2014
 Joint Forces Headquarters G3 40 HPW
 Administration
@@ -68,11 +75,13 @@ Administration
 ▪ Executed full lifecycle personnel actions including, evaluations; transfers records; processes soldiers for separation and retirement
 ▪ Processed and executed personnel service center level procedures and actions officer candidate school, warrant officer flight training, and other training; processed recommendations for awards and decorations; prepared letters of sympathy to next of kin;
 ▪ Processed bars to reenlistment and suspension of favorable personnel actions, line of duty investigations; deployment forms
+
 EDUCATION
 United States Army Sergeants Major Academy (USASMA) April 2020
 Master of Business Administration (MBA) – summa cum laude-Grantham University September 2015
 Bachelor of Science, Business Administration – cum laude-Grantham University September 2011
 Associates of Science, Mechanical Engineering Technology - Springfield Technical Community College May 1998
+
 AWARDS AND COMMENDATIONS
 ▪ Air Medal
 ▪ Iraq Campaign Medal
@@ -80,6 +89,7 @@ AWARDS AND COMMENDATIONS
 ▪ Army Commendation Medal
 ▪ Global War on Terrorism Service Medal
 ▪ National Defense Service Medal
+
 TECHNICAL SKILLS
 Operating Systems: Windows, Oracle,
 Database & Networks: MOBCOP, NIPRNET and SIPRNET
