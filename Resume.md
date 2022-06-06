@@ -1,2 +1,0 @@
-Summary# 
-An active-duty United States Army National Guard leader with more than 32 years of experience in aviation maintenance, budget analyst, and human resources management. I have directed inspection, assembly, quality, and distribution of flight, safety and survival equipment worldwide. During my career, I have successfully managed operations, training programs, and inventory, of multi-million-dollar aircraft systems. Notably, I am an adaptable professional with a keen interest in technology and cybersecurity.
