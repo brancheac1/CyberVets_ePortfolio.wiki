@@ -60,7 +60,7 @@ Aviation Management October 2019 – Present
 ▪ Maintain accountability and mission readiness and additional mission equipment valued at over $4 million
 
 ## Battalion Operations NCOIC / First Sergeant August 2016 – September 2019
-## 1100th Theater Aviation Sustainment Maintenance Group 40 HPW
+### 1100th Theater Aviation Sustainment Maintenance Group 40 HPW
 ### Operations and Maintenance
 ▪ Led the readiness, training, manning, equipping, safety, standardization, discipline, and welfare of 105 soldiers
 
