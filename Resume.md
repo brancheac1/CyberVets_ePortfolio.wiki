@@ -34,7 +34,7 @@ Aviation Management October 2019 – Present
 
 CMS CyberVets Program Apprenticeship May 2022 - Present 
 
-##CMS CyberVets Program - Center for Medicare and Medicaid 40 hours per week (HPW) 
+## CMS CyberVets Program - Center for Medicare and Medicaid 40 hours per week (HPW) 
 
 ▪ Performing and learning project-based cybersecurity tasks such as network forensics, reverse engineering, network operations, web exploitation, Linux exploitation, Windows exploitation, reverse engineering Linux arm, disk forensics, android exploitation, defensive hunting, implant development, and malware repurposing. 
 
