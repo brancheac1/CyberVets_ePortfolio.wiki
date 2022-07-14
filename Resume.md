@@ -32,6 +32,14 @@ Army National Guard November 1989 - Present
 
 Aviation Management October 2019 – Present
 
+CMS CyberVets Program Apprenticeship May 2022 - Present 
+
+##CMS CyberVets Program - Center for Medicare and Medicaid 40 hours per week (HPW) 
+
+▪ Performing and learning project-based cybersecurity tasks such as network forensics, reverse engineering, network operations, web exploitation, Linux exploitation, Windows exploitation, reverse engineering Linux arm, disk forensics, android exploitation, defensive hunting, implant development, and malware repurposing. 
+
+▪ Working towards several different certifications such as Security +, Network +, GSEC, and Certified Ethical Hacking.
+
 ## Brigade Operations Sergeant Major – 29th Combat Aviation Brigade 40 hours per week (HPW)
 ### Supervisory Management
 ▪ Supervisor and non-commissioned officer in charge (NCOIC) in the operations and training (S3) section. Responsible for the synchronization of all staff functions for the commander and ensuring adequate training, funding, and development plans are in place and executed for and by the Battalions 
