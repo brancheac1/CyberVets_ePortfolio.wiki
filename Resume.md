@@ -29,6 +29,7 @@ Secret - Active
 # EXPERIENCE
 
 Army National Guard November 1989 - Present
+
 Aviation Management October 2019 – Present
 
 ## Brigade Operations Sergeant Major – 29th Combat Aviation Brigade 40 hours per week (HPW)
@@ -123,8 +124,11 @@ Aviation Management October 2019 – Present
 
 # EDUCATION
 United States Army Sergeants Major Academy (USASMA) April 2020
+
 Master of Business Administration (MBA) – summa cum laude-Grantham University September 2015
+
 Bachelor of Science, Business Administration – cum laude-Grantham University September 2011
+
 Associates of Science, Mechanical Engineering Technology - Springfield Technical Community College May 1998
 
 # AWARDS AND COMMENDATIONS
