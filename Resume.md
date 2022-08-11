@@ -36,9 +36,9 @@ CMS CyberVets Program Apprenticeship May 2022 - Present
 
 ## CMS CyberVets Program - Centers for Medicare and Medicaid Services 40 hours per week (HPW) 
 
-▪ Performing and learning project-based cybersecurity tasks such as network forensics, reverse engineering, network operations, web exploitation, Linux exploitation, Windows exploitation, reverse engineering Linux arm, disk forensics, android exploitation, defensive hunting, implant development, and malware repurposing. 
+▪ Performing and learning project-based cybersecurity tasks such as network forensics, reverse engineering, web exploitation, Linux exploitation, Windows exploitation, Network Security Advanced, Windows Enterprise Security, and disc forensics. 
 
-▪ Working towards several different certifications such as Security +, Network +, GSEC, and Certified Ethical Hacking.
+▪ Working towards GSEC certification.
 
 ## Brigade Operations Sergeant Major – 29th Combat Aviation Brigade 40 hours per week (HPW)
 ### Supervisory Management
